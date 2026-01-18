@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+#main{
+    height:100%;
+    width:100%;
+    background-color:white;
+    padding:20px;
+    display:flex;
+    gap:35px;
+    flex-wrap:wrap;
+    display:flex;
+    justify-content:space-evenly;
+    background-image:url("https://plus.unsplash.com/premium_photo-1731950913352-0cce4eb3a74d?q=80&w=1175&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+}
+#main>h1{
+    font-size:60px;
+    text-align:center;
+    color:white;
+}
+#card{
+    background-color:white;
+    height:300px;
+    width:250px;
+    box-shadow:10px 10px 50px black;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    
+}
+#card img{
+    height:178px;
+    width:250px;
+    
+    object-fit:cover;
+    border-radius:10px;
+    
+    
+    
+
+}
+#card h4{
+    font-size:30px;
+    padding:10px;
+}
+#card button{
+    padding:20px 30px;
+    font-size:25px;
+    background-color:lightblue;
+    border-radius:30%;
+    cursor:pointer;
+    font-weight:800;
+    
+}
+#card button:hover{
+    background-color:white;
+}
